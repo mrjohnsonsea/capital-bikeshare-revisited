@@ -1,0 +1,22 @@
+[project]
+name = "capital-bikeshare-forecast"
+version = "0.1.0"
+description = "Forecasting hourly bike departures at every active Capital Bikeshare station in the Washington, DC system, using a gradient-boosted model trained on trip history, weather, and the built environment around each dock."
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "holidays>=0.98",
+    "ipykernel>=7.2.0",
+    "lightgbm>=4.6.0",
+    "matplotlib>=3.10.9",
+    "meteostat>=2.1.4",
+    "numpy>=2.4.6",
+    "osmnx>=2.1.0",
+    "pandas>=3.0.3",
+    "pathlib>=1.0.1",
+    "pyarrow>=24.0.0",
+    "requests>=2.34.2",
+    "scikit-learn>=1.8.0",
+    "seaborn>=0.13.2",
+    "statsmodels>=0.14.6",
+]
